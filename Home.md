@@ -18,6 +18,7 @@ __`Undefined function 'utFindFiles' for input arguments of type 'cell'.`
    explosions detector code folder).
 5. Hit run, selecting the df20 folder containing the xwav files. 
 6. The detector will begin. Detection mat files are generated in an "Explosions" folder created in the df20 folder. 
-7. After running your detections through GPL Review, if you want to convert the detection mat files into times when explosions occurred, use **merge_explosions_one_file.m** 
+
+After running your detections through GPL Review (https://github.com/ScrippsWhaleAcoustics/GPLReview), if you want to convert the detection mat files into times when airguns occurred, use **merge_explosions_one_file.m** 
 
 Note: You will have to convert these times from CVS format to a date format in Excel!
