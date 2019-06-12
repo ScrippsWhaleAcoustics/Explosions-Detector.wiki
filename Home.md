@@ -1,4 +1,3 @@
-![SWAL Logo](https://user-images.githubusercontent.com/30326591/59055038-cf18a600-8849-11e9-9ee4-a86e9bdc848f.JPG)
 # Explosions Detector
 
 To run the explosions detector:
